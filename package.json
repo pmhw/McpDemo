@@ -1,0 +1,24 @@
+{
+  "name": "mcp-lottery-demo",
+  "version": "1.0.0",
+  "description": "MCP 抽签工具演示",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "start:http": "node src/server-http.js",
+    "dev": "node --watch src/server.js",
+    "dev:http": "node --watch src/server-http.js",
+    "demo": "node demo.js",
+    "test": "node test-client.js --test",
+    "test:http": "node test-http-client.js --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "keywords": ["mcp", "lottery", "demo"],
+  "author": "Your Name",
+  "license": "MIT"
+}

@@ -1,0 +1,9 @@
+{
+    "mcpServers": {
+      "lottery-tool": {
+        "command": "node",
+        "args": ["D:\\代码存储\\McpDemo\\src\\server.js"],
+        "cwd": "D:\\代码存储\\McpDemo"
+      }
+    }
+  }
